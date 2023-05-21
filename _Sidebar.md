@@ -41,6 +41,6 @@
     <h2>기능 정리</h2>
     </summary>
         <ul>
-            <li><a href="https://github.com/HiddenLayerSDGN/HiddenLayer/wiki/230503"> 로그인/계정 </a></li>
+            <li><a href="https://github.com/HiddenLayerSDGN/HiddenLayer/wiki/account"> 로그인/계정 </a></li>
         </ul>
 </details>
